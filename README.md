@@ -1,4 +1,8 @@
+<img src="https://tessaayv79.github.io/assets/art/azure-bicep.svg" width="100%" alt="Traffic reaches a platform that scales from two to five instances.">
+
 # Azure Web Platform with Bicep
+
+[Project brief (PDF)](https://tessaayv79.github.io/briefs/azure-web-platform.pdf) · [Portfolio](https://tessaayv79.github.io)
 
 **Infrastructure as Code for a highly available web application on Azure.**
 
