@@ -1,6 +1,6 @@
 // =============================================================================
 // main.lowcost.bicep
-// CST8918 - Final Project - LOW-COST LIVE DEPLOYMENT VALIDATION VERSION
+// LOW-COST LIVE DEPLOYMENT VALIDATION VERSION
 // Author: Nejla Ayvazoglu
 //
 // Purpose:

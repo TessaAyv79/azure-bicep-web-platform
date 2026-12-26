@@ -1,6 +1,6 @@
 // =============================================================================
 // main.bicep
-// CST8918 - Final Project - Azure Bicep Scenario
+// Azure Bicep Scenario
 // Migrating a web application to Azure: web app + Azure SQL Database + storage.
 // Extended to cover all six required infrastructure areas.
 // Author: Nejla Ayvazoglu

@@ -2,8 +2,6 @@
 
 **Infrastructure as Code for a highly available web application on Azure.**
 
-> Final project for CST8918 DevOps: Infrastructure as Code, Algonquin College, 2026.
-
 ## What it defines
 
 | Area | Resources |
@@ -30,7 +28,7 @@ Delete the resource group afterwards to stop charges.
 
 ## Status and limitations
 
-- Validated with `az bicep build`. It has not been deployed live because the student credit had run out.
+- Validated with `az bicep build`. It has not been deployed live.
 - The gateway listens on HTTP. Production needs an HTTPS listener with a certificate.
 - The SQL firewall allows Azure services. A private endpoint would be safer in production.
 
